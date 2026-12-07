@@ -113,67 +113,81 @@ export const myProjects = [
   },
 ];
 
+
 export const mySocials = [
   {
     name: "Github",
-    href: "https://github.com/Smokeengine",
+    href: "https://github.com/anuv10",
     icon: "/assets/socials/github.svg",
   },
   {
     name: "Linkedin",
-    href: "https://www.linkedin.com/in/anurag-vemula/",
+    href: "https://www.linkedin.com/in/vemula-anurag/",
     icon: "/assets/socials/linkedIn.svg",
   },
-  {
-    name: "Instagram",
-    href: "https://www.instagram.com/smokeengine_x/",
-    icon: "/assets/socials/instagram.svg",
-  },
+
 ];
 
 export const experiences = [
-{
-  title: "AI/ML Engineer",
-  job: "Morgan Stanley",
-  date: "Oct 2025 - Present",
-  contents: [
-    "Built a RAG system using LangChain, Pinecone, OCR ingestion, and FastAPI that reached 93%+ answer accuracy with citations and cut document lookup time by 70%, giving analysts reliable answers grounded in source material.",
-    "Designed an agentic MCP and LangGraph workflow that automated 6+ manual investigation steps and cut investigation time by 40%, connecting LLM tool use to internal data and services.",
-    "Engineered fraud detection models with XGBoost, LightGBM, CatBoost, TensorFlow, scikit-learn, and Spark on 15M+ daily transactions and 8TB+ of data, raising accuracy 34% over a rules-based baseline and cutting detection time by 38%.",
-    "Delivered 14 independently deployable microservices using Java 21 Spring Boot, Python FastAPI, and React with TypeScript, using OpenAPI codegen and JVM tuning to cut p99 latency by 84ms and hold it under 250ms.",
-    "Reduced deployment and rollback time by 45% and moved releases from biweekly to weekly by standardizing containerized, versioned ML pipelines with MLflow, Docker, Kubernetes, and Azure DevOps.",
-    "Built 30+ Prometheus, Grafana, Datadog, and CloudWatch dashboards for 5+ teams, cutting incident diagnosis time by 35% and drift time-to-detect by 60% through end-to-end monitoring of data drift, prediction quality, and pipeline health."
-  ],
-},
-{
-  title: "Full Stack Engineer",
-  job: "TILT / Colorado State University",
-  date: "Apr 2024 - Oct 2025",
-  contents: [
-    "Built a RAG chatbot using LangChain, ChromaDB, Ollama, and Mistral that served 35,000+ users with sub-4s latency, developed with Claude Code, Cursor, Codex, and OpenCode.",
-    "Built a 20+ component React and TypeScript library that raised Lighthouse performance scores from 72 to 94, backed by Node.js with Express and GraphQL APIs.",
-    "Built ETL pipelines feeding KPI dashboards that saved 30+ stakeholders 10+ hours per week, on SQL Server, Oracle, and PostgreSQL.",
-    "Wrote 150+ Playwright, Jest, and React Testing Library scenarios with Selenium, Cucumber, and GitHub Actions CI/CD, cutting manual regression effort by 50%.",
-    "Deployed on AWS (EC2, S3, CloudFront) with Docker, and ran a usability survey of 39 participants that surfaced 37 violations, with competitive analysis of 30+ universities.",
-    "Mentored junior engineers on coding standards and design techniques, and ran design and code reviews for teammates' applications."
-  ],
-},
-{
-  title: "Machine Learning Engineer",
-  job: "Persistent Systems",
-  date: "May 2021 - Nov 2023",
-  contents: [
-    "Designed machine learning and NLP solutions using Python, scikit-learn, TensorFlow, NLTK, and FastAPI to automate customer support ticket classification and resolution workflows.",
-    "Built end-to-end ML pipelines for data preprocessing, feature extraction, model training, validation, and deployment using Azure ML, Docker, Git, Jenkins, and Kubernetes.",
-    "Raised ticket classification macro F1 from 0.79 to 0.88, a 31% accuracy gain, through supervised learning, text vectorization with Transformers, and deep learning based intent recognition for enterprise support automation.",
-    "Integrated RESTful APIs and Java Spring Boot microservices with enterprise applications to support real-time chatbot responses, handling 10K+ interactions per month in under 1.5s.",
-    "Cut model training time by 45% using distributed computing, GPU acceleration, and parallel processing across large-scale enterprise machine learning environments.",
-    "Coordinated with cross-functional teams in Agile and Scrum environments while maintaining version control, CI/CD pipelines, testing, and production deployment.",
-    "Processed 8M+ enterprise support records using SQL, MongoDB, Apache Spark, and cloud-based analytics services to improve prediction quality and operational efficiency."
-  ],
-},
-  
+  {
+    title: "Software Engineer",
+    job: "Morgan Stanley",
+    date: "Oct 2025 - Present",
+    contents: [
+      "Built trade-settlement and portfolio risk microservices with Java 21, Spring Boot, and Apache Kafka, processing 350K+ financial events daily and cutting end-to-end processing latency by 42%.",
+
+      "Designed idempotent Kafka consumers and dead-letter queue retry workflows, eliminating message-drop incidents and reducing manual reconciliation tickets by 68%.",
+
+      "Delivered 14 independently deployable microservices using Java, Python FastAPI, and C# ASP.NET Core, securing REST APIs with OAuth2, JWT, and role-based access controls.",
+
+      "Migrated legacy wealth-management services to AWS EKS, RDS, and S3, sustaining 99.99% SLA uptime through peak market-open traffic.",
+
+      "Automated multi-environment provisioning with Terraform and Python, cutting staging and UAT spin-up from 3 days to 18 minutes across 6 engineering squads.",
+
+      "Standardized zero-downtime blue/green deployments with GitHub Actions and Docker, moving releases from biweekly to daily for supported services without production rollbacks.",
+
+      "Built observability and latency-profiling services in Go and Python, identifying real-time JVM and API bottlenecks and cutting mean time to resolution by 45%.",
+
+      "Built real-time portfolio and trade-monitoring dashboards using Next.js App Router, React, TypeScript, and WebSockets, reducing UI render latency by 48%.",
+
+      "Implemented SSR, data caching, and optimistic UI updates in Next.js, improving Largest Contentful Paint from 3.1s to 1.1s and reducing redundant API calls by 40%.",
+
+      "Built an accessible React, TypeScript, and Tailwind CSS component library adopted across 5 engineering teams, accelerating frontend feature delivery by 35% while meeting WCAG 2.1 AA.",
+
+      "Shipped a production RAG compliance and research assistant with Python, FastAPI, PostgreSQL, and pgvector, reducing analyst document-lookup time by 55% and retrieval latency from 680ms to 145ms across 2M+ documents."
+    ],
+  },
+
+
+  {
+    title: "Software Engineer",
+    job: "Persistent Systems",
+    date: "May 2021 - Nov 2023",
+    contents: [
+      "Led backend microservices modernization for an enterprise BFSI client using Java 17, Spring Boot, AWS ECS, Lambda, and SQS, increasing peak API throughput by 3.2x for 120K+ concurrent users.",
+
+      "Re-architected PostgreSQL schemas, optimized composite indexes, and implemented distributed Redis caching, reducing API response times from 580ms to 125ms and database CPU load by 45%.",
+
+      "Built asynchronous data ingestion pipelines with Python, FastAPI, and Kafka, processing 1.5M+ daily records and cutting downstream analytics synchronization latency by 60%.",
+
+      "Developed enterprise applications and third-party REST API integrations using C#, .NET MVC, Java, React, and TypeScript, implementing resilient API contracts and retry mechanisms.",
+
+      "Provisioned production AWS EKS clusters and VPC networking with Terraform across 14 microservices, reducing monthly AWS compute spend by 24%.",
+
+      "Built a Go CLI and service-health monitor that automated SSL certificate rotation and pod health checks across 40+ microservices, saving 12+ engineering hours per week.",
+
+      "Added JUnit, Pytest, SonarQube, and Trivy quality gates to Jenkins pipelines, increasing code coverage from 52% to 89% and catching critical vulnerabilities before release.",
+
+      "Executed zero-downtime database migrations and API versioning during a 2.5-year monolith-to-microservices modernization, delivering every quarterly client milestone on schedule.",
+
+      "Worked directly with enterprise clients on requirements discovery, technical design, implementation, deployment, and production troubleshooting."
+    ],
+  },
 ];
+
+
+  
+
 export const reviews = [
   {
     name: "Jack",
