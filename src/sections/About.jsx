@@ -19,12 +19,12 @@ const About = () => {
           <div className="z-10">
             <p className="headtext">Hi, I'm Anurag Vemula</p>
             <p className="subtext">
-              Over the last 3+ years, I've designed and deployed 
-production ML systems — from real-time fraud detection 
-pipelines processing 15M+ daily transactions at Morgan Stanley, 
-to RAG systems, LLM evaluation frameworks, and NLP automation 
-at scale. I bridge the gap between research and production, 
-building AI that's fast, reliable, and measurable.
+              Over the last 4+ years, I've built backend services, distributed 
+systems, and cloud infrastructure for financial services and 
+enterprise software, from Kafka-driven trade-settlement 
+microservices processing 350K+ daily events at Morgan Stanley 
+to full-stack apps and production RAG services. I build software 
+that's fast, reliable, and easy to ship.
 
             </p>
           </div>
